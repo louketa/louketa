@@ -24,9 +24,8 @@
 <br />
 <br />
 
-<p><em>🏗️ Studying last semester of systems analysis and development</p>
 <p>🏡 I am Brazilian :)
-<p>🎮 Gamer and hardware enthusiast in his spare time</em></p>
+<p>🎮 Gamer and hardware enthusiast</em></p>
 
 <br />
 
