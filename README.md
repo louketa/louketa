@@ -25,7 +25,8 @@
 <br />
 
 <p>🏡 I am Brazilian :)
-<p>🎮 Gamer and hardware enthusiast</em></p>
+<p>🧑‍💻 Passion for development
+<p>🎮 Gamer, skater and hardware enthusiast in my spare time</em></p>
 
 <br />
 
