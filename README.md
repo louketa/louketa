@@ -28,6 +28,11 @@
 <p>🧑‍💻 Passion for development
 <p>🎮 Gamer, skater and hardware enthusiast in my spare time</em></p>
 
+<a href="https://brazlucas.github.io/lucas-braz/">
+ 📝 Portfólio
+</a>
+
+<br />
 <br />
 
 <div align="left">
