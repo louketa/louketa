@@ -18,20 +18,14 @@
     <img title="Github Yearly commits" alt="Github Yearly" src="https://badges.strrl.dev/years/Brazlucas?style=flat&color=bd00ff&logo=github" />
   </a>
   <a href="https://github.com/Brazlucas">
-    <img title="Github Monthly commits" alt="Github Monthly" src="https://badges.strrl.dev/commits/monthly/Brazlucas?style=flat&color=00d2ff" />
-  </a>
-  <a href="https://github.com/Brazlucas">
     <img title="Total Repos" alt="Repos" src="https://badges.strrl.dev/repos/Brazlucas?style=flat&color=bd00ff" />
+  </a>
+   <a href="https://wakatime.com/@9225804a-db5b-43a1-8cc8-e5de30485b36">
+    <img src="https://wakatime.com/badge/user/9225804a-db5b-43a1-8cc8-e5de30485b36.svg" alt="Total time coded since Apr 24 2023" />
   </a>
 </div>
 
 <br />
-
-<div align="center">
-  <a href="https://wakatime.com/@9225804a-db5b-43a1-8cc8-e5de30485b36">
-    <img src="https://wakatime.com/badge/user/9225804a-db5b-43a1-8cc8-e5de30485b36.svg" alt="Total time coded since Apr 24 2023" />
-  </a>
-</div>
 
 <br />
 
