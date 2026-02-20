@@ -52,7 +52,7 @@
 <br />
 
 <div align="center">
-  <img height="160rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brazlucas&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0d1117&title_color=bd00ff&text_color=ffffff" />
+  <!-- <img height="160rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brazlucas&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0d1117&title_color=bd00ff&text_color=ffffff" /> -->
   <img height="160rem" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brazlucas&theme=radical" />
 </div>
 
