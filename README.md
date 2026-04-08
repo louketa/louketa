@@ -36,7 +36,7 @@
 
   <br />
 
-  <a href="https://brazlucas.github.io/lucas-braz/">
+  <a href="https://www.lucasdev.site">
    <b>✨ Visit my Portfolio ✨</b>
   </a>
 </div>
