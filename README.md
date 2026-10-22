@@ -46,7 +46,7 @@
 
 <div align="center">
   <h3>🛠️ Technologies & Tools</h3>
-  <img src="https://skillicons.dev/icons?i=html,css,sass,javascript,typescript,nest,vue,react,php,laravel,go,redis,postgresql,bash,nodejs,docker,expressjs,jest,linux,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,javascript,typescript,nest,vue,react,php,laravel,go,rust,redis,postgresql,bash,nodejs,docker,expressjs,jest,linux,git&theme=dark" />
 </div>
 
 <br />
