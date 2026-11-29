@@ -5,7 +5,7 @@
 <div align="left">
   <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="70">
   <a href="https://www.lucasdev.site">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=F59E0B&size=30&center=true&vCenter=true&width=560&lines=Hi!+I'm+Lucas+Moreira;PHP+%2B+Vue+systems;Rust+tools+and+TUIs;AI+automations+that+save+hours" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=F59E0B&size=30&center=true&vCenter=true&width=700&lines=Hi!+I'm+Lucas+Moreira;Ol%C3%A1!+Eu+sou+o+Lucas+Moreira;PHP+%2B+Vue+systems;Sistemas+em+PHP+%2B+Vue;Rust+tools+and+TUIs;Ferramentas+e+TUIs+em+Rust;AI+automations+that+save+hours;Automa%C3%A7%C3%B5es+com+IA+que+poupam+horas" alt="Typing intro" />
   </a>
 </div>
 
