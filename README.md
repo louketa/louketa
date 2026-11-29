@@ -27,7 +27,7 @@
 
 - Admin panels, CRUDs, dashboards and APIs with **Laravel**, **Inertia** and **Vue 3**.
 
-## 🦀 Rust
+## <img src="./rust.gif" width="36" alt="Spinning Rust logo" /> Rust
 
 <img src="https://skillicons.dev/icons?i=rust,linux,bash,arch&theme=dark" />
 
