@@ -3,7 +3,7 @@
 <br />
 
 <div align="left">
-  <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="70">
+  <a href="https://www.youtube.com/@pato.ensina"><img src="https://raw.githubusercontent.com/louketa/louketa/main/pato.svg" width="96" alt="Pato Ensina, my 3D duck mascot" title="Pato Ensina on YouTube" /></a>
   <a href="https://www.lucasdev.site">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=F59E0B&size=30&center=true&vCenter=true&width=700&lines=Hi!+I'm+Lucas+Moreira;Ol%C3%A1!+Eu+sou+o+Lucas+Moreira;PHP+%2B+Vue+systems;Sistemas+em+PHP+%2B+Vue;Rust+tools+and+TUIs;Ferramentas+e+TUIs+em+Rust;AI+automations+that+save+hours;Automa%C3%A7%C3%B5es+com+IA+que+poupam+horas" alt="Typing intro" />
   </a>
@@ -17,6 +17,12 @@
   <br />
   <a href="https://www.lucasdev.site"><img src="https://img.shields.io/badge/Portfolio-lucasdev.site-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.lucasdev.site/3d/"><img src="https://img.shields.io/badge/3D_Portfolio-Blender-FB923C?style=for-the-badge&logo=blender&logoColor=white" alt="3D Portfolio" /></a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/louketa/louketa/main/terminal.svg" width="760" alt="Terminal: whoami, setup and stack" />
 </div>
 
 <br />
@@ -44,6 +50,18 @@
 
 <br />
 
+## 🦆 Pato Ensina: latest videos
+
+Tech explained by a 3D duck I modeled in Blender, with voice, subtitles and music made by local AI on my RTX 3080.
+
+<!-- YOUTUBE:START -->
+<!-- YOUTUBE:END -->
+
+<a href="https://www.youtube.com/@pato.ensina"><img src="https://img.shields.io/badge/YouTube-@pato.ensina-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.instagram.com/pato.ensina/"><img src="https://img.shields.io/badge/Instagram-pato.ensina-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+<br />
+
 <div align="center">
   <h3>🛠️ Also work with</h3>
   <img src="https://skillicons.dev/icons?i=react,nest,express,go,threejs,blender,wordpress&theme=dark" />
@@ -57,8 +75,16 @@
 
 <br />
 
+<br />
+
 <div align="center">
-  <a href="https://www.youtube.com/@pato.ensina"><img src="https://img.shields.io/badge/YouTube-Pato_Ensina-FF0000?style=flat&logo=youtube&logoColor=white" /></a>
-  <a href="https://www.instagram.com/pato.ensina/"><img src="https://img.shields.io/badge/Instagram-pato.ensina-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.lucasdev.site/#contact"><img src="https://img.shields.io/badge/Contact-lucasdev.site-F59E0B?style=flat" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/louketa/louketa/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/louketa/louketa/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/louketa/louketa/output/github-snake-dark.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</div>
+
+<div align="center">
+  <a href="https://www.lucasdev.site/#contact"><img src="https://img.shields.io/badge/Contact-lucasdev.site-F59E0B?style=flat" alt="Contact" /></a>
 </div>
