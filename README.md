@@ -50,17 +50,6 @@
 
 <br />
 
-## 🦆 Pato Ensina: latest videos
-
-Tech explained by a 3D duck I modeled in Blender, with voice, subtitles and music made by local AI on my RTX 3080.
-
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/LjH01090ePI"><img width="24%" src="https://i.ytimg.com/vi/LjH01090ePI/mqdefault.jpg" alt="GTA 6 já roda no PC, como? #hacker #gta6 #gta6pc #ps5" title="GTA 6 já roda no PC, como? #hacker #gta6 #gta6pc #ps5" /></a><a href="https://www.youtube.com/shorts/SG5Grxd1sLQ"><img width="24%" src="https://i.ytimg.com/vi/SG5Grxd1sLQ/mqdefault.jpg" alt="🚨🚨 SEUS DADOS PODEM ESTAR EM RISCO! #hacker #caixa #cybersegurança" title="🚨🚨 SEUS DADOS PODEM ESTAR EM RISCO! #hacker #caixa #cybersegurança" /></a><a href="https://www.youtube.com/shorts/y1ulHV42vz4"><img width="24%" src="https://i.ytimg.com/vi/y1ulHV42vz4/mqdefault.jpg" alt="PHISHING: o golpe que pode roubar seus dados sem você perceber! #tecnologia #hacker" title="PHISHING: o golpe que pode roubar seus dados sem você perceber! #tecnologia #hacker" /></a><a href="https://www.youtube.com/shorts/th_3AZzQJeE"><img width="24%" src="https://i.ytimg.com/vi/th_3AZzQJeE/mqdefault.jpg" alt="A MICROSOFT CAIU. E O MUNDO SENTIU. #tecnologia #curiosidadestech #microsoft #hacker" title="A MICROSOFT CAIU. E O MUNDO SENTIU. #tecnologia #curiosidadestech #microsoft #hacker" /></a><!-- YOUTUBE:END -->
-
-<a href="https://www.youtube.com/@pato.ensina"><img src="https://img.shields.io/badge/YouTube-@pato.ensina-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://www.instagram.com/pato.ensina/"><img src="https://img.shields.io/badge/Instagram-pato.ensina-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
-
-<br />
-
 <div align="center">
   <h3>🛠️ Also work with</h3>
   <img src="https://skillicons.dev/icons?i=react,nest,express,go,threejs,blender,wordpress&theme=dark" />
@@ -74,16 +63,17 @@ Tech explained by a 3D duck I modeled in Blender, with voice, subtitles and musi
 
 <br />
 
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/louketa/louketa/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/louketa/louketa/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/louketa/louketa/output/github-snake-dark.svg" alt="Snake eating my contribution graph" />
-  </picture>
-</div>
-
 <div align="center">
   <a href="https://www.lucasdev.site/#contact"><img src="https://img.shields.io/badge/Contact-lucasdev.site-F59E0B?style=flat" alt="Contact" /></a>
 </div>
+
+<br />
+
+## 🦆 Pato Ensina: latest videos
+
+Tech explained by a 3D duck I modeled in Blender, with voice, subtitles and music made by local AI on my RTX 3080.
+
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/LjH01090ePI"><img width="24%" src="https://i.ytimg.com/vi/LjH01090ePI/mqdefault.jpg" alt="GTA 6 já roda no PC, como? #hacker #gta6 #gta6pc #ps5" title="GTA 6 já roda no PC, como? #hacker #gta6 #gta6pc #ps5" /></a><a href="https://www.youtube.com/shorts/SG5Grxd1sLQ"><img width="24%" src="https://i.ytimg.com/vi/SG5Grxd1sLQ/mqdefault.jpg" alt="🚨🚨 SEUS DADOS PODEM ESTAR EM RISCO! #hacker #caixa #cybersegurança" title="🚨🚨 SEUS DADOS PODEM ESTAR EM RISCO! #hacker #caixa #cybersegurança" /></a><a href="https://www.youtube.com/shorts/y1ulHV42vz4"><img width="24%" src="https://i.ytimg.com/vi/y1ulHV42vz4/mqdefault.jpg" alt="PHISHING: o golpe que pode roubar seus dados sem você perceber! #tecnologia #hacker" title="PHISHING: o golpe que pode roubar seus dados sem você perceber! #tecnologia #hacker" /></a><a href="https://www.youtube.com/shorts/th_3AZzQJeE"><img width="24%" src="https://i.ytimg.com/vi/th_3AZzQJeE/mqdefault.jpg" alt="A MICROSOFT CAIU. E O MUNDO SENTIU. #tecnologia #curiosidadestech #microsoft #hacker" title="A MICROSOFT CAIU. E O MUNDO SENTIU. #tecnologia #curiosidadestech #microsoft #hacker" /></a><!-- YOUTUBE:END -->
+
+<a href="https://www.youtube.com/@pato.ensina"><img src="https://img.shields.io/badge/YouTube-@pato.ensina-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.instagram.com/pato.ensina/"><img src="https://img.shields.io/badge/Instagram-pato.ensina-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
