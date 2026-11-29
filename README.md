@@ -23,10 +23,9 @@
 
 ## 🐘 PHP + Vue systems
 
-<img src="https://skillicons.dev/icons?i=php,laravel,vue,ts,tailwind,postgres,mysql,redis,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,php,laravel,vue,ts,tailwind,postgres,mysql,redis,docker&theme=dark" />
 
 - Admin panels, CRUDs, dashboards and APIs with **Laravel**, **Inertia** and **Vue 3**.
-- [**caliope**](https://github.com/louketa/caliope): self-publishing platform for short writing (Laravel + Postgres).
 
 ## 🦀 Rust
 
@@ -47,7 +46,7 @@
 
 <div align="center">
   <h3>🛠️ Also work with</h3>
-  <img src="https://skillicons.dev/icons?i=react,nest,express,go,git,blender,wordpress&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nest,express,go,blender,wordpress&theme=dark" />
 </div>
 
 <br />
