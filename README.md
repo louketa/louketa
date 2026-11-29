@@ -46,7 +46,7 @@
 
 <div align="center">
   <h3>🛠️ Also work with</h3>
-  <img src="https://skillicons.dev/icons?i=react,nest,express,go,blender,wordpress&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nest,express,go,threejs,blender,wordpress&theme=dark" />
 </div>
 
 <br />
