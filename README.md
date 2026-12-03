@@ -33,6 +33,12 @@
 
 - Admin panels, CRUDs, dashboards and APIs with **Laravel**, **Inertia** and **Vue 3**.
 
+## ☁️ Cloud & Google Cloud
+
+<img src="https://skillicons.dev/icons?i=gcp&theme=dark" alt="Google Cloud" />
+
+I have knowledge of cloud computing and Google Cloud (GCP), including cloud infrastructure fundamentals, managed services, scalability, availability, and how cloud platforms support application deployment and growth.
+
 ## <img src="https://raw.githubusercontent.com/louketa/louketa/main/rust.svg" width="40" alt="Spinning Rust logo" /> Rust
 
 <img src="https://skillicons.dev/icons?i=rust,linux,bash,arch&theme=dark" />
@@ -53,7 +59,6 @@
 <div align="center">
   <h3>🛠️ Also work with</h3>
   <img src="https://skillicons.dev/icons?i=react,nest,express,go,gcp,threejs,blender,wordpress&theme=dark" />
-- Google Cloud (GCP): cloud platform knowledge.
 </div>
 
 <br />
