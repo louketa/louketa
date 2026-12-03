@@ -33,11 +33,17 @@
 
 - Admin panels, CRUDs, dashboards and APIs with **Laravel**, **Inertia** and **Vue 3**.
 
-## ☁️ Cloud & Google Cloud
+## ☁️ Cloud, Google Cloud & AWS
 
-<img src="https://skillicons.dev/icons?i=gcp&theme=dark" alt="Google Cloud" />
+<img src="https://skillicons.dev/icons?i=gcp,aws&theme=dark" alt="Google Cloud and AWS" />
 
-I have knowledge of cloud computing and Google Cloud (GCP), including cloud infrastructure fundamentals, managed services, scalability, availability, and how cloud platforms support application deployment and growth.
+I have knowledge of cloud computing across **Google Cloud (GCP)** and **AWS**, including cloud infrastructure fundamentals, managed services, scalability, availability, and deploying applications in the cloud.
+
+With AWS, common tasks include:
+
+- **Compute:** running application workloads on EC2 and using Lambda for serverless functions.
+- **Storage and databases:** storing files in S3 and working with managed relational databases in RDS.
+- **Security and operations:** managing access with IAM and monitoring resources with CloudWatch.
 
 ## <img src="https://raw.githubusercontent.com/louketa/louketa/main/rust.svg" width="40" alt="Spinning Rust logo" /> Rust
 
